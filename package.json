@@ -5,8 +5,7 @@
   "main": "index.js",
   "scripts": {
     "dev": "ts-node-dev --transpile-only src/api/server.ts",
-    "start": "ts-node --transpile-only src/api/server.ts",
-    "generate": "prisma generate",
+    "generate": "dotenv -e .env.db -e .env.port -e .env.local -- npx prisma generate",
     "test": "dotenv -e .env.db -e .env.port -e .env.local -- npx jest"
   },
   "keywords": [

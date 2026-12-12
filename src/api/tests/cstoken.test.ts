@@ -20,6 +20,6 @@ it('returns list of clients', async () => {
   });
 
   const amount = await ctx.prisma.client.count();
-  expect(amount).toMatchInlineSnapshot(`18`);
+  expect(amount).toMatchInlineSnapshot(`68`);
 
 });

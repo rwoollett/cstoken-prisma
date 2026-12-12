@@ -15,6 +15,7 @@ model Client {
   connected      Boolean       @default(false)
   connectedAt    DateTime?     
   disconnectedAt DateTime?     
+  lastSeenAt     DateTime?
   processId      String?
 }
 
